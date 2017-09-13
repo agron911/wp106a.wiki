@@ -1,6 +1,6 @@
 Welcome to the Agron's wiki!
 
-#蔡承寰(Agron)的學習筆記
+# 蔡承寰(Agron)的學習筆記
 
 * 什麼事 electron.js
     * 基於 javascript 和node.js 是相似的系統
