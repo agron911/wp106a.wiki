@@ -1,5 +1,5 @@
 * [學習筆記](home)
-* [第一周] (week one)
+* [ 第 一 周 ] (week one)
 * [第二周] (week two.md)
 * [第三周] (week three.md)
 * [第四周] (week four.md)
